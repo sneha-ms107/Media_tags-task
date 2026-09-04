@@ -1,0 +1,29 @@
+1.Which symbol creates an array — [ ] or { }?
+[]
+
+2.What index number does the first item in an array have?
+0
+
+3.How do you read a property from an object using dot notation?
+We can read an object property using dot notation by writing the object name, a dot (.), and the property name. 
+object.property
+
+4.Which loop keyword lets you write for(let x of list)?
+of
+
+5.Which method adds an event listener to a button?
+addEventListener()
+
+
+
+
+
+
+
+
+
+
+
+
+
+

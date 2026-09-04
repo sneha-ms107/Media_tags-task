@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questions</title>
+</head>
+<body>
+  <h2>Names</h2>
+  <ul id="nameList"></ul>
+  <button id="button">Click Me</button>
+  <p id="message"></p>
+  <script>
+    const names = ["Archana", "Anu", "Priya", "krishna"];
+    const nameList = document.getElementById("nameList")
+    for (let i = 0; i < names.length; i++) {
+      const currentName = names[i];
+      const listItem = document.createElement("li");
+      listItem.textContent = currentName;
+      nameList.appendChild(listItem);
+    }
+    const button = document.getElementById("button");
+    const message = document.getElementById("message");
+    button.addEventListener("click", function() {
+      message.textContent = "Hello";
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
