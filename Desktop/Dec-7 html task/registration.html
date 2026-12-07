@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build a College Club Registration Form</title>
+</head>
+<body>
+    <h2>College Club Registration Form</h2>
+    <form>
+        <fieldset>
+            <label for="name">Student Name</label>
+            <input type="text" id="name" name="studentname" required><br><br>
+            <label for="email">Enter your email</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="number">Phone Number</label>
+            <input type="tel" id="number" name="phonenumber" pattern="[0-9]{10}" required><br><br>
+            <label for="dob">Date Of Birth</label>
+            <input type="date" id="dob" name="dateofbirth" required><br><br>
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option value="bca">BCA</option>
+                <option value="bba">BBA</option>
+                <option value="bcom">B.Com</option>
+            </select><br><br>
+            <label>Year Of Study</label><br>
+            <label for="first">First year</label>
+            <input type="radio" id="first" name="year" value="first year"><br><br>
+            <label for="second">Second Year</label>
+            <input type="radio" id="second" name="year" value="second year"><br><br>
+            <label for="third">Third Year</label>
+            <input type="radio" id="third" name="year" value="third year"><br><br>
+            <label>Clubs Interested In </label><br>
+            <label for="music">Music Club</label>
+            <input type="checkbox" id="music" name="club" value="Music"><br><br>
+            <label for="sports">Sports Club</label>
+            <input type="checkbox" id="sports" name="club" value="Sports"><br><br>
+            <label for="arts">Arts Club</label>
+            <input type="checkbox" id="arts" name="club" value="Arts"><br><br>
+            <label for="comment">What do you want to join :</label>
+            <textarea id="comment" name="comment" rows="4" cols="40"></textarea>
+            <button type="submit">Submit</button>
+        </fieldset>
+    </form>
+</body>
+</html>

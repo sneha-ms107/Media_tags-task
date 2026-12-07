@@ -1,0 +1,9 @@
+placeholder : Shows a hint inside the input box
+required :  Must fill in this field
+readonly : Can see the value but cannot change it
+disabled : Cannot use or edit this field
+min : Sets the minimum value
+max : Sets the maximum value
+maxlength : Sets the maximum number of characters
+autocomplete : Fills in information automatically
+datalist : Select a suggestion 
