@@ -1,0 +1,5 @@
+1. Blog post with 10 photos
+I choose <img> with srcset and sizes because it uses smaller images on phones and saves mobile data.
+
+2.Wide homepage banner
+I choose <picture> with <source> and <img> because it shows a different crop of the image on phones.
